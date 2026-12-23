@@ -3,8 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Samved Vivek — Data Scientist</title>
+<title>Samved Vivek, Data Scientist</title>
 <meta name="description" content="Samved Vivek: data science and machine learning. Adversarial robustness, forecasting, RAG systems, and models shipped end to end." />
+<meta name="theme-color" content="#08090E" />
+<meta property="og:title" content="Samved Vivek, Data Scientist" />
+<meta property="og:description" content="Machine learning projects, research and experience." />
+<meta property="og:url" content="https://samvedvivek.github.io/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090E'/%3E%3Cpath d='M8 23 16 9l8 14' stroke='%237C8CFF' stroke-width='2' fill='none'/%3E%3Cg fill='%23A98BFF'%3E%3Ccircle cx='8' cy='23' r='3'/%3E%3Ccircle cx='16' cy='9' r='3'/%3E%3Ccircle cx='24' cy='23' r='3'/%3E%3C/g%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -14,8 +19,8 @@
     --panel: rgba(255,255,255,0.04);
     --panel-2: rgba(255,255,255,0.065);
     --ink: #ECEEF4;
-    --ink-soft: #9AA1B0;
-    --ink-faint: #646B7C;
+    --ink-soft: #B4BAC8;
+    --ink-faint: #8C94A6;
     --line: rgba(255,255,255,0.055);
     --border: rgba(255,255,255,0.10);
     --border-2: rgba(255,255,255,0.18);
@@ -233,6 +238,61 @@
   @keyframes ringspin { to { --ring: 360deg; } }
 
   @media (prefers-reduced-motion: reduce) { .cursor-glow { display: none; } .feature::after { animation: none; } }
+
+  /* ===== layout refresh ===== */
+  section.block { scroll-margin-top: 92px; }
+  .rounds { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--border); }
+  .rounds a { display: grid; grid-template-columns: 2.6em 1fr; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 15px; }
+  .rounds a span { font-family: var(--mono); font-size: 13px; color: var(--signal); }
+  .rounds a:hover { color: #A9B4FF; }
+  .rounds li:last-child a { border-bottom: 0; }
+  .feature h3 a { color: inherit; }
+  .feature h3 a:hover { color: #A9B4FF; }
+  .projects { display: grid; gap: 18px; }
+  .card.proj { padding: 26px 24px; display: grid; gap: 24px; }
+  .proj h3 { font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 10px; }
+  .proj p { font-size: 15.5px; margin-bottom: 12px; }
+  .proj .stack, .older .stack { font-family: var(--mono); font-size: 12.5px; color: var(--ink-faint); }
+  .proj .links { gap: 10px; margin-top: 18px; }
+  .proj .links a { padding: 9px 15px; border: 1px solid var(--border-2); border-radius: 9px; color: var(--ink); transition: border-color .2s, background .2s; }
+  .proj .links a:first-child { background: rgba(124,140,255,0.16); border-color: rgba(124,140,255,0.5); }
+  .proj .links a:hover { border-color: var(--signal); background: rgba(124,140,255,0.26); color: #fff; }
+  .fig { margin: 0; align-self: center; min-width: 0; }
+  .fig figcaption { font-size: 13px; line-height: 1.45; color: var(--ink-faint); margin-top: 12px; }
+  .fig .big { font-family: var(--display); font-weight: 700; font-size: 2.7rem; line-height: 1; letter-spacing: -0.03em; }
+  .fig svg { display: block; width: 100%; height: auto; }
+  .bars { display: grid; grid-template-columns: auto 1fr auto; gap: 11px 12px; align-items: center; font-size: 13.5px; }
+  .bars i, .split { display: block; height: 10px; border-radius: 5px; background: rgba(255,255,255,0.08); overflow: hidden; }
+  .bars i b, .split b { display: block; height: 100%; border-radius: 5px; background: linear-gradient(90deg, var(--signal), var(--signal-2)); }
+  .bars span:nth-child(3n) { font-family: var(--mono); font-size: 13px; }
+  .split { height: 14px; margin-top: 16px; background: var(--cyan); }
+  .split b { border-radius: 0; border-right: 3px solid var(--bg); }
+  .older-h { font-family: var(--display); font-weight: 600; font-size: 1.25rem; margin: 46px 0 8px; }
+  .older { list-style: none; margin: 0; padding: 0; }
+  .older li { padding: 18px 0; border-top: 1px solid var(--border); display: grid; gap: 4px 28px; }
+  .older h4 { font-family: var(--display); font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin: 0; }
+  .older p { margin: 0 0 4px; font-size: 14.5px; color: var(--ink-soft); }
+  .mob-nav { flex-wrap: wrap; padding-bottom: 0; }
+  .mob-links { display: flex; gap: 20px; width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .mob-links::-webkit-scrollbar { display: none; }
+  .mob-links a { flex: none; font-size: 14px; color: var(--ink-soft); padding: 9px 0 11px; border-bottom: 2px solid transparent; }
+  .mob-links a.on { color: #fff; border-color: var(--signal); }
+  @media (min-width: 900px) {
+    section.block { padding: 58px 0; scroll-margin-top: 0; }
+    section.block:first-child { padding-top: 56px; }
+    .d-wrap { padding: 0 44px; }
+    .card.proj { grid-template-columns: 1.2fr 0.8fr; gap: 40px; padding: 32px 34px; }
+    .rounds { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; padding-top: 6px; }
+    .rounds a { grid-template-columns: 1fr; gap: 2px; border-bottom: 0; line-height: 1.35; padding-bottom: 0; }
+    .older li { grid-template-columns: 0.8fr 1.2fr; }
+    .older .stack { margin-top: 5px; display: block; }
+    .desk-side { padding: 34px 30px 28px; }
+    .desk-side .brandline { margin-bottom: 20px; }
+    .desk-nav a { padding: 6px 12px; }
+    .desk-nav a.on { background: rgba(124,140,255,0.13); color: #fff; }
+    .desk-nav a.on::before { width: 24px; background: var(--signal); box-shadow: 0 0 10px var(--signal); }
+    .side-contact { display: grid; grid-template-columns: 1fr 1fr; margin-top: 18px; }
+  }
 </style>
 </head>
 <body>
@@ -249,6 +309,7 @@
 <header class="mob-nav">
   <a class="brand" href="index.html">samved<span> / portfolio</span></a>
   <a class="log" href="competition-log.html">Competition log</a>
+  <nav class="mob-links" aria-label="Sections"><a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Toolbox</a><a href="#about">About</a></nav>
 </header>
 
 <section class="mob-hero">
@@ -256,9 +317,9 @@
   <h1 class="reveal grad decode" style="--i:1">Samved Vivek</h1>
   <p class="lede reveal" style="--i:2">Machine learning that holds up under <b>noise, adversaries, and messy real data</b>, shipped end to end. Data science at UW-Madison, with work across quant finance and ML research.</p>
   <div class="cta reveal" style="--i:3">
-    <a class="btn primary full" href="competition-log.html">View the competition log →</a>
-    <a class="btn ghost" href="#work">Work</a>
+    <a class="btn primary full" href="#work">See my work</a>
     <a class="btn ghost" href="mailto:samvedvivek1@gmail.com">Email</a>
+    <a class="btn ghost" href="https://github.com/SamvedVivek">GitHub</a>
   </div>
   <div class="nowcard reveal" style="--i:4">
     <div class="bar"><span class="live"></span> now</div>
@@ -284,6 +345,7 @@
     <a href="#education">Education</a>
     <a href="#skills">Toolbox</a>
     <a href="#about">About</a>
+    <a href="competition-log.html">Competition log</a>
   </nav>
   <div class="nowcard">
     <div class="bar"><span class="live"></span> now</div>
@@ -294,8 +356,7 @@
     </ul>
   </div>
   <div class="side-contact">
-    <a class="btn primary" href="competition-log.html">Competition log →</a>
-    <a class="btn ghost" href="mailto:samvedvivek1@gmail.com">Email</a>
+    <a class="btn primary" href="mailto:samvedvivek1@gmail.com">Email</a>
     <a class="btn ghost" href="https://github.com/SamvedVivek">GitHub</a>
   </div>
 </aside>
@@ -310,69 +371,57 @@
         <span class="sec-index">01</span>
         <h2>Selected work</h2>
         <span class="grow"></span>
-        <a class="more" href="https://github.com/SamvedVivek">more on GitHub →</a>
+        <a class="more" href="https://github.com/SamvedVivek">More on GitHub</a>
       </div>
 
-      <a class="feature reveal" href="competition-log.html">
+      <article class="feature reveal">
         <span class="spot"></span><span class="accent grad-anim"></span>
         <div class="frow"><span class="chip solid">Featured</span><span class="chip win">5 / 5 scores</span></div>
-        <h3>CS540 Competition Log</h3>
+        <h3><a href="competition-log.html">CS540 Competition Log</a></h3>
         <p class="fcredit">with <b>Jae Woo Song</b> and <b>Nick Newcomer</b></p>
-        <p>Five machine learning competitions in adversarial and noise robust classification, cleared in full. Noise robust training, PGD confidence attacks, style clustered digit generation, and aligning two embedding spaces with Procrustes to steer a debate agent. Written up strategy by strategy.</p>
-        <div class="tags" style="margin-bottom:16px"><span class="tag">adversarial ML</span><span class="tag">PGD</span><span class="tag">robustness</span><span class="tag">embeddings</span><span class="tag">PyTorch</span></div>
-        <span class="go">Read the write up →</span>
-      </a>
+        <p>Five machine learning competitions, cleared in full and written up strategy by strategy. Pick one to read how we approached it.</p>
+        <ul class="rounds"><li><a href="competition-log.html#a1"><span>A1</span>Noise robustness</a></li><li><a href="competition-log.html#a2"><span>A2</span>Shared ID race</a></li><li><a href="competition-log.html#a3"><span>A3</span>Node budget</a></li><li><a href="competition-log.html#a4"><span>A4</span>Digit attack</a></li><li><a href="competition-log.html#a5"><span>A5</span>Embedding steer</a></li></ul>
+      </article>
 
-      <div class="grid">
-        <div class="card reveal"><span class="spot"></span>
-          <h3>Rockstar Games Player Churn</h3>
-          <p>Predicts whether a Steam reviewer stops playing within 30 days, from about 40,000 reviews scored for sentiment. Retrains itself weekly. ROC AUC is about 0.63, level with a logistic regression baseline.</p>
-          <div class="tags"><span class="tag">XGBoost</span><span class="tag">RoBERTa</span><span class="tag">SHAP</span><span class="tag">GitHub Actions</span></div>
-          <div class="links"><a href="https://steam-churn-prediction.vercel.app" aria-label="Rockstar Games Player Churn: Live site">Live site →</a><a href="https://github.com/SamvedVivek/steam-churn-prediction" aria-label="Rockstar Games Player Churn: Code">Code →</a></div>
-        </div>
-        <div class="card reveal" style="--i:1"><span class="spot"></span>
-          <h3>Banking Intent Classifier</h3>
-          <p>Sorts support messages into 77 banking intents at 91.4% test accuracy. Unsure cases go to a human, which automates 94% of tickets at 94.4% accuracy.</p>
-          <div class="tags"><span class="tag">scikit-learn</span><span class="tag">FastAPI</span><span class="tag">Docker</span><span class="tag">SQLite</span></div>
-          <div class="links"><a href="https://banking-intent-classifier.onrender.com" aria-label="Banking Intent Classifier: Live demo">Live demo →</a><a href="https://github.com/SamvedVivek/Banking-Intent-Classifier" aria-label="Banking Intent Classifier: Code">Code →</a></div>
-        </div>
-        <div class="card reveal" style="--i:2"><span class="spot"></span>
-          <h3>The Dog Game: Nash DQN</h3>
-          <p>A Nash DQN learns the equilibrium of a two player game without being told the rules, then is graded against the exact answer. Mean exploitability fell from 0.07 to 0.0006.</p>
-          <div class="tags"><span class="tag">multi agent RL</span><span class="tag">DQN</span><span class="tag">MMD</span><span class="tag">NumPy</span></div>
-          <div class="links"><a href="https://samvedvivek.github.io/dog-game-nash-dqn/" aria-label="The Dog Game: Nash DQN: Live site">Live site →</a><a href="https://github.com/SamvedVivek/dog-game-nash-dqn" aria-label="The Dog Game: Nash DQN: Code">Code →</a></div>
-        </div>
-        <div class="card reveal" style="--i:3"><span class="spot"></span>
-          <h3>RAG Document Chat</h3>
-          <p>Chat over your own documents with grounded, retrieval backed answers. Built end to end with a vector store and an LLM.</p>
-          <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Claude Haiku</span><span class="tag">MiniLM</span></div>
-        </div>
-        <div class="card reveal" style="--i:4"><span class="spot"></span>
-          <h3>Customer Churn Prediction</h3>
-          <p>A churn model trained and deployed as a live service with an interactive frontend, so predictions run on demand.</p>
-          <div class="tags"><span class="tag">XGBoost</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">Render</span></div>
-        </div>
-        <div class="card reveal" style="--i:5"><span class="spot"></span>
-          <h3>Stock Time Series Forecasting</h3>
-          <p>Forecasting Microsoft stock movement, comparing gradient boosted trees against a dedicated forecasting model.</p>
-          <div class="tags"><span class="tag">XGBoost</span><span class="tag">Prophet</span><span class="tag">time series</span></div>
-        </div>
-        <div class="card reveal" style="--i:6"><span class="spot"></span>
-          <h3>Image Denoising</h3>
-          <p>A convolutional denoiser trained on real world sensor noise, recovering clean images from noisy captures.</p>
-          <div class="tags"><span class="tag">DnCNN</span><span class="tag">Conv2D</span><span class="tag">SIDD</span></div>
-        </div>
-        <div class="card reveal" style="--i:7"><span class="spot"></span>
-          <h3>Crash Resistant Portfolio Model</h3>
-          <p>A portfolio construction model built to hold its footing through market downturns, not only in calm periods.</p>
-          <div class="tags"><span class="tag">quant finance</span><span class="tag">optimisation</span><span class="tag">risk</span></div>
-        </div>
-        <div class="card reveal" style="--i:8"><span class="spot"></span>
-          <h3>Fandango Rating Inflation</h3>
-          <p>A statistical study of whether a film ratings site inflates its scores, using hypothesis testing in R.</p>
-          <div class="tags"><span class="tag">R</span><span class="tag">t-tests</span><span class="tag">statistics</span></div>
-        </div>
+      <div class="projects">
+        <article class="card proj reveal"><span class="spot"></span>
+          <div>
+            <h3>Rockstar Games Player Churn</h3>
+            <p>Predicts whether a Steam reviewer will stop playing within 30 days, using about 40,000 reviews scored for sentiment. It retrains itself every week. ROC AUC is about 0.63, level with a logistic regression baseline.</p>
+            <div class="stack">XGBoost, RoBERTa, SHAP, GitHub Actions</div>
+            <div class="links"><a href="https://steam-churn-prediction.vercel.app" aria-label="Rockstar Games Player Churn: Live site">Live site</a><a href="https://github.com/SamvedVivek/steam-churn-prediction" aria-label="Rockstar Games Player Churn: Code">Code</a></div>
+          </div>
+          <figure class="fig"><div class="bars"><span>GTA V Enhanced</span><i><b style="width:62.5%"></b></i><span>62.5%</span><span>GTA IV</span><i><b style="width:50.0%"></b></i><span>50.0%</span><span>GTA V Legacy</span><i><b style="width:41.6%"></b></i><span>41.6%</span></div><figcaption>Reviewers who stopped playing within 30 days, 21 Dec 2026 run.</figcaption></figure>
+        </article>
+        <article class="card proj reveal"><span class="spot"></span>
+          <div>
+            <h3>Banking Intent Classifier</h3>
+            <p>Sorts customer messages into 77 banking intents at 91.4% test accuracy, routes each to a support team, and hands the unsure ones to a person.</p>
+            <div class="stack">scikit-learn, FastAPI, Docker, SQLite</div>
+            <div class="links"><a href="https://banking-intent-classifier.onrender.com" aria-label="Banking Intent Classifier: Live demo">Live demo</a><a href="https://github.com/SamvedVivek/Banking-Intent-Classifier" aria-label="Banking Intent Classifier: Code">Code</a></div>
+          </div>
+          <figure class="fig"><div class="big">94.3%</div><div class="split" role="img" aria-label="94.3% automated, 5.7% sent to a human"><b style="width:94.3%"></b></div><figcaption>of tickets routed automatically, at 94.4% accuracy. The other 5.7% go to a human.</figcaption></figure>
+        </article>
+        <article class="card proj reveal"><span class="spot"></span>
+          <div>
+            <h3>The Dog Game: Nash DQN</h3>
+            <p>Two houses share one dog, and each pulls it closer to home. The network learns the equilibrium without being told the rules, then is graded against the exact answer.</p>
+            <div class="stack">Multi agent RL, DQN, MMD, NumPy</div>
+            <div class="links"><a href="https://samvedvivek.github.io/dog-game-nash-dqn/" aria-label="The Dog Game: Nash DQN: Live site">Live site</a><a href="https://github.com/SamvedVivek/dog-game-nash-dqn" aria-label="The Dog Game: Nash DQN: Code">Code</a></div>
+          </div>
+          <figure class="fig"><svg viewBox="0 0 300 150" role="img" aria-label="Mean exploitability falls from 0.0700 to 0.0006 over five versions"><path d="M20 149H280" stroke="rgba(255,255,255,.18)"/><polyline points="20,27.1 85,32.1 150,101.1 215,103.6 280,121.8" fill="none" stroke="#7C8CFF" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="27.1" r="4.5" fill="#A98BFF"/><circle cx="85" cy="32.1" r="4.5" fill="#A98BFF"/><circle cx="150" cy="101.1" r="4.5" fill="#A98BFF"/><circle cx="215" cy="103.6" r="4.5" fill="#A98BFF"/><circle cx="280" cy="121.8" r="4.5" fill="#A98BFF"/><g fill="#ECEEF4" font-family="JetBrains Mono, monospace" font-size="13"><text x="14" y="14">0.0700</text><text x="286" y="142" text-anchor="end">0.0006</text></g></svg><figcaption>Mean exploitability over five versions, log scale. Zero is a perfect equilibrium.</figcaption></figure>
+        </article>
       </div>
+
+      <h3 class="older-h reveal">More projects</h3>
+      <ul class="older reveal">
+          <li><h4><a href="https://github.com/SamvedVivek/Retriever-Augmented-Generation-Using-LangChain">RAG Document Chat</a></h4><div><p>Chat over your own documents with grounded, retrieval backed answers.</p><span class="stack">LangChain, ChromaDB, Claude Haiku, MiniLM</span></div></li>
+          <li><h4><a href="https://github.com/SamvedVivek/Customer-Churn-Prediction">Customer Churn Prediction</a></h4><div><p>A churn model deployed as a service, with a frontend for running predictions.</p><span class="stack">XGBoost, FastAPI, Streamlit, Render</span></div></li>
+          <li><h4><a href="https://github.com/SamvedVivek/Time-Series">Stock Time Series Forecasting</a></h4><div><p>Forecasting Microsoft stock, comparing gradient boosted trees with Prophet.</p><span class="stack">XGBoost, Prophet</span></div></li>
+          <li><h4>Image Denoising</h4><div><p>A convolutional denoiser trained on real world sensor noise.</p><span class="stack">DnCNN, Conv2D, SIDD</span></div></li>
+          <li><h4>Crash Resistant Portfolio Model</h4><div><p>Portfolio construction built to hold its footing through market downturns.</p><span class="stack">K means, mean variance optimisation</span></div></li>
+          <li><h4><a href="https://github.com/SamvedVivek/Fandango-Inflation-Stats">Fandango Rating Inflation</a></h4><div><p>Tests whether a film ratings site inflates its scores.</p><span class="stack">R, t tests</span></div></li>
+      </ul>
     </div>
   </section>
 
@@ -466,10 +515,11 @@
   [].slice.call(document.querySelectorAll(".card, .feature")).forEach(function (el) {
     el.addEventListener("pointermove", function (e) {
       var r = el.getBoundingClientRect();
+      var tilt = r.width > 600 ? 1.6 : 6;
       var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
       el.style.setProperty("--mx", (px * 100) + "%");
       el.style.setProperty("--my", (py * 100) + "%");
-      if (fine && !reduce) el.style.transform = "perspective(900px) rotateX(" + ((0.5 - py) * 6).toFixed(2) + "deg) rotateY(" + ((px - 0.5) * 6).toFixed(2) + "deg) translateY(-5px)";
+      if (fine && !reduce) el.style.transform = "perspective(900px) rotateX(" + ((0.5 - py) * tilt).toFixed(2) + "deg) rotateY(" + ((px - 0.5) * tilt).toFixed(2) + "deg) translateY(-5px)";
     });
     el.addEventListener("pointerleave", function () { el.style.transform = ""; });
   });
@@ -491,12 +541,24 @@
   (function () {
     var sections = ["work", "research", "experience", "education", "skills", "about"].map(function (id) { return document.getElementById(id); });
     var idx = [].slice.call(document.querySelectorAll(".sec-index"));
+    var links = [].slice.call(document.querySelectorAll(".desk-nav a, .mob-links a"));
+    var strip = document.querySelector(".mob-links"), last = null;
     var ticking = false;
     function update() {
       ticking = false;
       var line = window.innerHeight * 0.42;
       var current = sections[0];
       sections.forEach(function (s) { if (s && s.getBoundingClientRect().top <= line) current = s; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1];
+      if (current !== last) {
+        last = current;
+        links.forEach(function (a) {
+          var on = a.getAttribute("href") === "#" + current.id;
+          a.classList.toggle("on", on);
+          if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
+          if (on && a.parentNode === strip) strip.scrollLeft = a.offsetLeft - 22;
+        });
+      }
       var curIdx = current ? current.querySelector(".sec-index") : null;
       idx.forEach(function (el) { el.classList.toggle("lit", el === curIdx); });
     }
