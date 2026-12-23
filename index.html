@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Samved Vivek, Data Scientist</title>
-<meta name="description" content="Samved Vivek: data science and machine learning. Adversarial robustness, forecasting, RAG systems, and models shipped end to end." />
+<meta name="description" content="The personal portfolio of Samved Vivek, a data science student at UW-Madison. Machine learning projects, research and experience." />
 <meta name="theme-color" content="#08090E" />
 <meta property="og:title" content="Samved Vivek, Data Scientist" />
 <meta property="og:description" content="Machine learning projects, research and experience." />
@@ -111,23 +111,6 @@
   .sec-head .more { font-family: var(--mono); font-size: 12.5px; color: var(--ink-soft); }
   .sec-head .more:hover { color: var(--signal); }
 
-  /* featured */
-  .feature { position: relative; display: block; border: 1px solid var(--border); background: var(--panel); border-radius: 18px; padding: 30px; overflow: hidden; text-decoration: none; color: inherit; backdrop-filter: blur(14px); transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .3s, border-color .25s; margin-bottom: 18px; }
-  .feature .spot { position: absolute; inset: 0; z-index: 0; opacity: 0; transition: opacity .3s; background: radial-gradient(340px circle at var(--mx,50%) var(--my,50%), rgba(124,140,255,0.16), transparent 60%); pointer-events: none; }
-  .feature .accent { position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--signal), var(--signal-2), transparent); background-size: 200% 100%; opacity: 0.9; animation: flow 6s linear infinite; }
-  @keyframes flow { to { background-position: 200% 0; } }
-  .feature > *:not(.spot):not(.accent) { position: relative; z-index: 1; }
-  .feature:hover { transform: translateY(-5px); border-color: var(--border-2); box-shadow: 0 30px 70px -30px rgba(0,0,0,0.85), 0 0 60px -22px var(--glow); }
-  .feature:hover .spot { opacity: 1; }
-  .feature .frow { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
-  .chip { font-family: var(--mono); font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; }
-  .chip.solid { background: linear-gradient(100deg, var(--signal), var(--signal-2)); color: #0A0B12; }
-  .chip.win { background: rgba(124,140,255,0.14); color: #B7C0FF; border: 1px solid rgba(124,140,255,0.3); }
-  .feature h3 { font-family: var(--display); font-weight: 600; font-size: 1.65rem; letter-spacing: -0.02em; margin: 0 0 12px; }
-  .feature p { margin: 0 0 16px; color: var(--ink-soft); max-width: 60ch; }
-  .feature .go { font-family: var(--mono); font-size: 12.5px; color: var(--signal); font-weight: 500; }
-  .feature .fcredit { font-family: var(--mono); font-size: 14px; color: var(--ink-faint); margin: 0 0 14px; }
-  .feature .fcredit b { color: var(--signal); font-weight: 700; }
 
   /* project grid */
   .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
@@ -156,7 +139,6 @@
 
   .about p { margin: 0 0 15px; color: var(--ink); }
   .about p b { color: #fff; }
-  .contact-row { display: flex; gap: 10px; flex-wrap: wrap; }
 
   /* ===== MOBILE (default) ===== */
   .desk-side { display: none; }
@@ -214,8 +196,6 @@
 
     .sec-index { font-size: 3.6rem; }
     .sec-head h2 { font-size: 2rem; }
-    .feature { padding: 34px; }
-    .feature h3 { font-size: 1.9rem; }
     .grid { grid-template-columns: 1fr 1fr; gap: 18px; }
     .row { grid-template-columns: 1fr auto; gap: 4px 20px; align-items: baseline; }
     .row .role { font-size: 1.16rem; }
@@ -232,22 +212,11 @@
   .cursor-glow { position: fixed; top: 0; left: 0; width: 440px; height: 440px; border-radius: 50%; transform: translate(-50%,-50%); pointer-events: none; z-index: 3; opacity: 0; transition: opacity .5s; background: radial-gradient(circle, rgba(124,140,255,0.10), rgba(169,139,255,0.05) 42%, transparent 62%); mix-blend-mode: screen; }
   @media (pointer: coarse) { .cursor-glow { display: none; } }
 
-  @property --ring { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
-  .feature::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; z-index: 2; pointer-events: none; opacity: 0; transition: opacity .45s; background: conic-gradient(from var(--ring, 0deg), transparent 0deg, var(--signal) 55deg, var(--signal-2) 110deg, transparent 165deg, transparent 360deg); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite: exclude; animation: ringspin 5s linear infinite; }
-  .feature:hover::after { opacity: 1; }
-  @keyframes ringspin { to { --ring: 360deg; } }
 
-  @media (prefers-reduced-motion: reduce) { .cursor-glow { display: none; } .feature::after { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .cursor-glow { display: none; } }
 
   /* ===== layout refresh ===== */
   section.block { scroll-margin-top: 92px; }
-  .rounds { list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid var(--border); }
-  .rounds a { display: grid; grid-template-columns: 2.6em 1fr; padding: 11px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 15px; }
-  .rounds a span { font-family: var(--mono); font-size: 13px; color: var(--signal); }
-  .rounds a:hover { color: #A9B4FF; }
-  .rounds li:last-child a { border-bottom: 0; }
-  .feature h3 a { color: inherit; }
-  .feature h3 a:hover { color: #A9B4FF; }
   .projects { display: grid; gap: 18px; }
   .card.proj { padding: 26px 24px; display: grid; gap: 24px; }
   .proj h3 { font-size: 1.4rem; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 10px; }
@@ -282,8 +251,6 @@
     section.block:first-child { padding-top: 56px; }
     .d-wrap { padding: 0 44px; }
     .card.proj { grid-template-columns: 1.2fr 0.8fr; gap: 40px; padding: 32px 34px; }
-    .rounds { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; padding-top: 6px; }
-    .rounds a { grid-template-columns: 1fr; gap: 2px; border-bottom: 0; line-height: 1.35; padding-bottom: 0; }
     .older li { grid-template-columns: 0.8fr 1.2fr; }
     .older .stack { margin-top: 5px; display: block; }
     .desk-side { padding: 34px 30px 28px; }
@@ -293,6 +260,37 @@
     .desk-nav a.on::before { width: 24px; background: var(--signal); box-shadow: 0 0 10px var(--signal); }
     .side-contact { display: grid; grid-template-columns: 1fr 1fr; margin-top: 18px; }
   }
+
+  /* ===== live training hero ===== */
+  .stage { position: relative; height: 584px; overflow: hidden; cursor: crosshair; background: var(--bg); isolation: isolate; -webkit-mask-image: linear-gradient(#000 calc(100% - 44px), transparent); mask-image: linear-gradient(#000 calc(100% - 44px), transparent); }
+  .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, transparent 38%, rgba(8,9,14,0.72) 68%, var(--bg) 100%); }
+  .stage-copy { position: absolute; z-index: 2; left: 22px; right: 22px; bottom: 46px; pointer-events: none; }
+  .stage-copy h2 { font-family: var(--display); font-weight: 700; font-size: clamp(2.1rem, 9.4vw, 3rem); line-height: 1; letter-spacing: -0.04em; margin: 0 0 14px; max-width: 12em; text-wrap: balance; }
+  .stage-copy p { margin: 0 0 18px; font-size: 15px; line-height: 1.5; max-width: 50ch; color: #D5D9E4; }
+  .stage-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+  .stage-row button { pointer-events: auto; cursor: pointer; font: 500 13px var(--mono); color: var(--ink); padding: 11px 16px; border-radius: 10px; border: 1px solid var(--border-2); background: rgba(8,9,14,0.6); transition: border-color .2s, background .2s; }
+  .stage-row button:first-child { background: var(--ink); border-color: var(--ink); color: #0A0B12; font-weight: 700; }
+  .stage-row button:hover { border-color: var(--signal); }
+  .stage-row button:first-child:hover { background: #fff; }
+  .stage-row button:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+  .stage-row output { font-family: var(--mono); font-size: 13px; color: #D5D9E4; font-variant-numeric: tabular-nums; }
+  #net { opacity: 0.5; }
+  html.js .bars i b, html.js .split b { transform-origin: left; transition: transform 1.1s cubic-bezier(.2,.7,.2,1) .25s; }
+  html.js .reveal:not(.in) .bars i b, html.js .reveal:not(.in) .split b { transform: scaleX(0); }
+  .fig polyline { stroke-dasharray: 1; transition: stroke-dashoffset 1.5s cubic-bezier(.4,0,.2,1) .25s; }
+  html.js .reveal:not(.in) .fig polyline { stroke-dashoffset: 1; }
+  @media (prefers-reduced-motion: reduce) { .bars i b, .split b, .fig polyline { transition: none !important; } }
+  @media (min-width: 900px) {
+    .stage { height: 100vh; min-height: 620px; max-height: 1000px; }
+    .stage-copy { left: 44px; right: 44px; bottom: 50px; }
+    .stage-copy h2 { font-size: clamp(3.2rem, 5.3vw, 5.8rem); line-height: 0.96; margin-bottom: 22px; }
+    .stage-copy p { font-size: 17px; }
+  }
+  .hello h2 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 7vw, 4.4rem); line-height: 1; letter-spacing: -0.04em; margin: 0 0 16px; }
+  .hello p { color: var(--ink-soft); margin: 0 0 22px; max-width: 46ch; }
+  .hello .mail { font-family: var(--display); font-weight: 600; font-size: clamp(1.25rem, 5.4vw, 2rem); letter-spacing: -0.02em; border-bottom: 2px solid rgba(124,140,255,0.45); padding-bottom: 4px; }
+  .hello .mail:hover { border-color: var(--signal); }
 </style>
 </head>
 <body>
@@ -308,8 +306,8 @@
 <!-- MOBILE CHROME -->
 <header class="mob-nav">
   <a class="brand" href="index.html">samved<span> / portfolio</span></a>
-  <a class="log" href="competition-log.html">Competition log</a>
-  <nav class="mob-links" aria-label="Sections"><a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Toolbox</a><a href="#about">About</a></nav>
+  <a class="log" href="mailto:samvedvivek1@gmail.com">Email me</a>
+  <nav class="mob-links" aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Toolbox</a></nav>
 </header>
 
 <section class="mob-hero">
@@ -337,15 +335,14 @@
   <div class="brandline"><b>samved</b> / portfolio</div>
   <h1 class="grad decode">Samved Vivek</h1>
   <p class="eyebrow">Data scientist</p>
-  <p class="lede">Machine learning that holds up under <b>noise, adversaries, and messy real data</b>, shipped end to end.</p>
+  <p class="lede">Data science at UW-Madison, with work across quant finance and ML research.</p>
   <nav class="desk-nav" aria-label="Sections">
+    <a href="#about">About</a>
     <a href="#work">Selected work</a>
     <a href="#research">Research</a>
     <a href="#experience">Experience</a>
     <a href="#education">Education</a>
     <a href="#skills">Toolbox</a>
-    <a href="#about">About</a>
-    <a href="competition-log.html">Competition log</a>
   </nav>
   <div class="nowcard">
     <div class="bar"><span class="live"></span> now</div>
@@ -362,26 +359,40 @@
 </aside>
 
 <main class="content">
+  <section class="stage" id="top" aria-label="Live neural network demo">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="stage-copy">
+      <h2>I build models that hold up when the data fights back</h2>
+      <p>Behind these words is a real neural network, training in your browser to tell two spirals apart. Click anywhere to feed it wrong labels and see if it holds.</p>
+      <div class="stage-row">
+        <button type="button" id="noise">Add bad data</button>
+        <button type="button" id="again">Start again</button>
+        <output id="score"></output>
+      </div>
+    </div>
+  </section>
   <div class="m-wrap">
+
+  <!-- ABOUT -->
+  <section class="block about" id="about">
+    <div class="d-wrap">
+      <div class="sec-head reveal"><span class="sec-index">01</span><h2>About</h2></div>
+      <div class="reveal">
+        <p>I am Samved, a final year Data Science student at UW-Madison with a Computer Science minor. My work spans data science, quantitative finance, and ML research, and I am drawn to the <b>messy edge of machine learning</b>, where models meet noise, adversaries, and data that does not behave.</p>
+        <p>I like taking a problem all the way through: framing it, building the model, and getting it deployed where people can actually use it. The projects below are where that shows up in practice.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- WORK -->
   <section class="block" id="work">
     <div class="d-wrap">
       <div class="sec-head reveal">
-        <span class="sec-index">01</span>
+        <span class="sec-index">02</span>
         <h2>Selected work</h2>
         <span class="grow"></span>
         <a class="more" href="https://github.com/SamvedVivek">More on GitHub</a>
       </div>
-
-      <article class="feature reveal">
-        <span class="spot"></span><span class="accent grad-anim"></span>
-        <div class="frow"><span class="chip solid">Featured</span><span class="chip win">5 / 5 scores</span></div>
-        <h3><a href="competition-log.html">CS540 Competition Log</a></h3>
-        <p class="fcredit">with <b>Jae Woo Song</b> and <b>Nick Newcomer</b></p>
-        <p>Five machine learning competitions, cleared in full and written up strategy by strategy. Pick one to read how we approached it.</p>
-        <ul class="rounds"><li><a href="competition-log.html#a1"><span>A1</span>Noise robustness</a></li><li><a href="competition-log.html#a2"><span>A2</span>Shared ID race</a></li><li><a href="competition-log.html#a3"><span>A3</span>Node budget</a></li><li><a href="competition-log.html#a4"><span>A4</span>Digit attack</a></li><li><a href="competition-log.html#a5"><span>A5</span>Embedding steer</a></li></ul>
-      </article>
 
       <div class="projects">
         <article class="card proj reveal"><span class="spot"></span>
@@ -409,12 +420,13 @@
             <div class="stack">Multi agent RL, DQN, MMD, NumPy</div>
             <div class="links"><a href="https://samvedvivek.github.io/dog-game-nash-dqn/" aria-label="The Dog Game: Nash DQN: Live site">Live site</a><a href="https://github.com/SamvedVivek/dog-game-nash-dqn" aria-label="The Dog Game: Nash DQN: Code">Code</a></div>
           </div>
-          <figure class="fig"><svg viewBox="0 0 300 150" role="img" aria-label="Mean exploitability falls from 0.0700 to 0.0006 over five versions"><path d="M20 149H280" stroke="rgba(255,255,255,.18)"/><polyline points="20,27.1 85,32.1 150,101.1 215,103.6 280,121.8" fill="none" stroke="#7C8CFF" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="27.1" r="4.5" fill="#A98BFF"/><circle cx="85" cy="32.1" r="4.5" fill="#A98BFF"/><circle cx="150" cy="101.1" r="4.5" fill="#A98BFF"/><circle cx="215" cy="103.6" r="4.5" fill="#A98BFF"/><circle cx="280" cy="121.8" r="4.5" fill="#A98BFF"/><g fill="#ECEEF4" font-family="JetBrains Mono, monospace" font-size="13"><text x="14" y="14">0.0700</text><text x="286" y="142" text-anchor="end">0.0006</text></g></svg><figcaption>Mean exploitability over five versions, log scale. Zero is a perfect equilibrium.</figcaption></figure>
+          <figure class="fig"><svg viewBox="0 0 300 150" role="img" aria-label="Mean exploitability falls from 0.0700 to 0.0006 over five versions"><path d="M20 149H280" stroke="rgba(255,255,255,.18)"/><polyline pathLength="1" points="20,27.1 85,32.1 150,101.1 215,103.6 280,121.8" fill="none" stroke="#7C8CFF" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="27.1" r="4.5" fill="#A98BFF"/><circle cx="85" cy="32.1" r="4.5" fill="#A98BFF"/><circle cx="150" cy="101.1" r="4.5" fill="#A98BFF"/><circle cx="215" cy="103.6" r="4.5" fill="#A98BFF"/><circle cx="280" cy="121.8" r="4.5" fill="#A98BFF"/><g fill="#ECEEF4" font-family="JetBrains Mono, monospace" font-size="13"><text x="14" y="14">0.0700</text><text x="286" y="142" text-anchor="end">0.0006</text></g></svg><figcaption>Mean exploitability over five versions, log scale. Zero is a perfect equilibrium.</figcaption></figure>
         </article>
       </div>
 
       <h3 class="older-h reveal">More projects</h3>
       <ul class="older reveal">
+          <li><h4><a href="competition-log.html">Neural Network Competitions</a></h4><div><p>Five rounds of adversarial and noise robust machine learning for CS540, all cleared, with Jae Woo Song and Nick Newcomer.</p><span class="stack">PyTorch, PGD, embeddings</span></div></li>
           <li><h4><a href="https://github.com/SamvedVivek/Retriever-Augmented-Generation-Using-LangChain">RAG Document Chat</a></h4><div><p>Chat over your own documents with grounded, retrieval backed answers.</p><span class="stack">LangChain, ChromaDB, Claude Haiku, MiniLM</span></div></li>
           <li><h4><a href="https://github.com/SamvedVivek/Customer-Churn-Prediction">Customer Churn Prediction</a></h4><div><p>A churn model deployed as a service, with a frontend for running predictions.</p><span class="stack">XGBoost, FastAPI, Streamlit, Render</span></div></li>
           <li><h4><a href="https://github.com/SamvedVivek/Time-Series">Stock Time Series Forecasting</a></h4><div><p>Forecasting Microsoft stock, comparing gradient boosted trees with Prophet.</p><span class="stack">XGBoost, Prophet</span></div></li>
@@ -428,7 +440,7 @@
   <!-- RESEARCH -->
   <section class="block" id="research">
     <div class="d-wrap">
-      <div class="sec-head reveal"><span class="sec-index">02</span><h2>Research</h2></div>
+      <div class="sec-head reveal"><span class="sec-index">03</span><h2>Research</h2></div>
       <div class="reveal">
         <div class="row"><div class="role">Multi agent reinforcement learning <span class="org">· UW-Madison</span></div><div class="meta">current</div><div class="desc">Undergraduate research with Prof Young Wu, using DQN and solvers such as Magnetic Mirror Descent (MMD) to reach more accurate outcomes.</div></div>
         <div class="row"><div class="role">Multi-Objective Web Service Optimization Using Grey Wolf Optimizer and Particle Swarm Optimization</div><div class="meta">2026</div><div class="desc">Coauthor. International Journal of Mathematics &amp; Computer Science, Vol. 21, Issue 3.</div></div>
@@ -439,7 +451,7 @@
   <!-- EXPERIENCE -->
   <section class="block" id="experience">
     <div class="d-wrap">
-      <div class="sec-head reveal"><span class="sec-index">03</span><h2>Experience</h2></div>
+      <div class="sec-head reveal"><span class="sec-index">04</span><h2>Experience</h2></div>
       <div class="reveal">
         <div class="row"><div class="role">Peer Mentor, CS320 <span class="org">· UW-Madison</span></div><div class="meta">Jun 2026 to present</div><div class="desc">Running three labs a week and supporting a batch of about 300 students in Python and data science.</div></div>
         <div class="row"><div class="role">Data Analyst Intern <span class="org">· Speridian Technologies</span></div><div class="meta">Jun to Aug 2026</div><div class="desc">Managed a MySQL database, built interactive Power BI dashboards, and wrote SQL queries to verify the results.</div></div>
@@ -452,7 +464,7 @@
   <!-- EDUCATION -->
   <section class="block" id="education">
     <div class="d-wrap">
-      <div class="sec-head reveal"><span class="sec-index">04</span><h2>Education</h2></div>
+      <div class="sec-head reveal"><span class="sec-index">05</span><h2>Education</h2></div>
       <div class="reveal">
         <div class="row"><div class="role">University of Wisconsin–Madison</div><div class="meta">Aug 2025 to May 2027</div><div class="desc">B.S. Data Science, minor in Computer Science. GPA 3.925.</div></div>
         <div class="row"><div class="role">Manipal Institute of Technology</div><div class="meta">Aug 2023 to May 2025</div><div class="desc">Undergraduate study.</div></div>
@@ -463,7 +475,7 @@
   <!-- SKILLS -->
   <section class="block" id="skills">
     <div class="d-wrap">
-      <div class="sec-head reveal"><span class="sec-index">05</span><h2>Toolbox</h2></div>
+      <div class="sec-head reveal"><span class="sec-index">06</span><h2>Toolbox</h2></div>
       <div class="skills reveal">
         <div class="skillgroup"><div class="lbl">Languages</div><div class="tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">MATLAB</span><span class="tag">SQL</span></div></div>
         <div class="skillgroup"><div class="lbl">ML &amp; deep learning</div><div class="tags"><span class="tag">PyTorch</span><span class="tag">XGBoost</span><span class="tag">scikit-learn</span><span class="tag">CNNs</span><span class="tag">PCA</span></div></div>
@@ -473,18 +485,11 @@
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="block about" id="about">
-    <div class="d-wrap">
-      <div class="sec-head reveal"><span class="sec-index">06</span><h2>About</h2></div>
-      <div class="reveal">
-        <p>I am a final year Data Science student at UW-Madison with a Computer Science minor. My work spans data science, quantitative finance, and ML research, and I am drawn to the <b>messy edge of machine learning</b>, where models meet noise, adversaries, and data that does not behave.</p>
-        <p>I like taking a problem all the way through: framing it, building the model, and getting it deployed where people can actually use it. The projects above are where that shows up in practice.</p>
-        <div class="contact-row" style="margin-top:10px">
-          <a class="btn primary" href="mailto:samvedvivek1@gmail.com">Email</a>
-          <a class="btn ghost" href="https://github.com/SamvedVivek">GitHub</a>
-        </div>
-      </div>
+  <section class="block hello" id="contact">
+    <div class="d-wrap reveal">
+      <h2>Say hello</h2>
+      <p>I graduate in May 2027. If you would like to talk about a role, some research or one of these projects, email me.</p>
+      <a class="mail" href="mailto:samvedvivek1@gmail.com">samvedvivek1@gmail.com</a>
     </div>
   </section>
 
@@ -512,7 +517,7 @@
 
   /* pointer spotlight + 3D tilt on cards */
   var fine = window.matchMedia("(pointer:fine)").matches;
-  [].slice.call(document.querySelectorAll(".card, .feature")).forEach(function (el) {
+  [].slice.call(document.querySelectorAll(".card")).forEach(function (el) {
     el.addEventListener("pointermove", function (e) {
       var r = el.getBoundingClientRect();
       var tilt = r.width > 600 ? 1.6 : 6;
@@ -539,7 +544,7 @@
 
   /* ignite the active section numeral on scroll */
   (function () {
-    var sections = ["work", "research", "experience", "education", "skills", "about"].map(function (id) { return document.getElementById(id); });
+    var sections = ["about", "work", "research", "experience", "education", "skills"].map(function (id) { return document.getElementById(id); });
     var idx = [].slice.call(document.querySelectorAll(".sec-index"));
     var links = [].slice.call(document.querySelectorAll(".desk-nav a, .mob-links a"));
     var strip = document.querySelector(".mob-links"), last = null;
@@ -547,13 +552,13 @@
     function update() {
       ticking = false;
       var line = window.innerHeight * 0.42;
-      var current = sections[0];
+      var current = null;
       sections.forEach(function (s) { if (s && s.getBoundingClientRect().top <= line) current = s; });
       if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) current = sections[sections.length - 1];
       if (current !== last) {
         last = current;
         links.forEach(function (a) {
-          var on = a.getAttribute("href") === "#" + current.id;
+          var on = !!current && a.getAttribute("href") === "#" + current.id;
           a.classList.toggle("on", on);
           if (on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");
           if (on && a.parentNode === strip) strip.scrollLeft = a.offsetLeft - 22;
@@ -606,6 +611,128 @@
     seed(); frame();
     if (reduce) cancelAnimationFrame(raf);
     var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(seed, 200); });
+  })();
+
+  /* hero: a 2-24-24-1 tanh network trained live with Adam */
+  (function () {
+    var cv = document.getElementById("field"), stage = cv.parentNode, ctx = cv.getContext("2d");
+    var low = document.createElement("canvas"), lctx = low.getContext("2d");
+    var score = document.getElementById("score");
+    var H = 24, NP = 3 * H + (H + 1) * H + H + 1, MAX = 3200, BATCH = 48;
+    var w, m, v, t, left, clean, bad, W, Ht, cx, cy, unit, gx, gy, F, img, raf = 0, visible = true;
+    var h1 = new Float32Array(H), h2 = new Float32Array(H), d1 = new Float32Array(H), d2 = new Float32Array(H), g = new Float32Array(NP);
+    var B = 3 * H, C = B + (H + 1) * H;
+
+    function gauss() { return Math.sqrt(-2 * Math.log(1 - Math.random())) * Math.cos(6.2832 * Math.random()); }
+    function forward(x, y) {
+      var i, j, z, k;
+      for (i = 0; i < H; i++) h1[i] = Math.tanh(w[3 * i] * x + w[3 * i + 1] * y + w[3 * i + 2]);
+      for (i = 0; i < H; i++) { k = B + i * (H + 1); z = w[k + H]; for (j = 0; j < H; j++) z += w[k + j] * h1[j]; h2[i] = Math.tanh(z); }
+      z = w[C + H]; for (i = 0; i < H; i++) z += w[C + i] * h2[i];
+      return z;
+    }
+    function train() {
+      g.fill(0); t++;
+      var n = clean.length + bad.length, i, j, k;
+      for (var b = 0; b < BATCH; b++) {
+        var q = Math.floor(Math.random() * n), p = q < clean.length ? clean[q] : bad[q - clean.length];
+        var e = (1 / (1 + Math.exp(-forward(p.x, p.y))) - p.c) / BATCH;
+        for (i = 0; i < H; i++) { g[C + i] += e * h2[i]; d2[i] = e * w[C + i] * (1 - h2[i] * h2[i]); }
+        g[C + H] += e; d1.fill(0);
+        for (i = 0; i < H; i++) { k = B + i * (H + 1); for (j = 0; j < H; j++) { g[k + j] += d2[i] * h1[j]; d1[j] += d2[i] * w[k + j]; } g[k + H] += d2[i]; }
+        for (i = 0; i < H; i++) { e = d1[i] * (1 - h1[i] * h1[i]); g[3 * i] += e * p.x; g[3 * i + 1] += e * p.y; g[3 * i + 2] += e; }
+      }
+      var c1 = 1 - Math.pow(0.9, t), c2 = 1 - Math.pow(0.999, t);
+      for (i = 0; i < NP; i++) {
+        m[i] = 0.9 * m[i] + 0.1 * g[i]; v[i] = 0.999 * v[i] + 0.001 * g[i] * g[i];
+        w[i] -= 0.008 * (m[i] / c1 / (Math.sqrt(v[i] / c2) + 1e-8) + 0.004 * w[i]);
+      }
+    }
+    function reset() {
+      w = new Float32Array(NP); m = new Float32Array(NP); v = new Float32Array(NP); t = 0; clean = []; bad = [];
+      for (var i = 0; i < NP; i++) w[i] = gauss() * (i < B ? 1.3 : 0.22);
+      for (i = 0; i < 240; i++) {
+        var c = i % 2, f = Math.sqrt(0.03 + 0.97 * Math.random()), a = f * 5.2 + c * Math.PI;
+        clean.push({ x: f * Math.cos(a) + gauss() * 0.025, y: f * Math.sin(a) + gauss() * 0.025, c: c });
+      }
+      left = MAX;
+    }
+    function size() {
+      W = stage.clientWidth; Ht = stage.clientHeight;
+      var d = Math.min(2, window.devicePixelRatio || 1);
+      cv.width = W * d; cv.height = Ht * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+      var wide = W > 700; unit = wide ? Math.min(W * 0.34, Ht * 0.37) : Math.min(W * 0.42, Ht * 0.29);
+      cx = W * (wide ? 0.66 : 0.5); cy = Ht * (wide ? 0.38 : 0.29);
+      gx = Math.min(110, Math.ceil(W / 11)) + 1; gy = Math.ceil(Ht / (W / (gx - 1))) + 1;
+      F = new Float32Array(gx * gy); low.width = gx; low.height = gy; img = lctx.createImageData(gx, gy);
+    }
+    function contour(level) {
+      var s = W / (gx - 1);
+      ctx.beginPath();
+      for (var j = 0; j < gy - 1; j++) for (var i = 0; i < gx - 1; i++) {
+        var k = j * gx + i, a = F[k] - level, b = F[k + 1] - level, c = F[k + gx + 1] - level, d = F[k + gx] - level, first = true;
+        function hit(x, y) { if (first) ctx.moveTo(x * s, y * s); else ctx.lineTo(x * s, y * s); first = !first; }
+        if (a > 0 !== b > 0) hit(i + a / (a - b), j);
+        if (b > 0 !== c > 0) hit(i + 1, j + b / (b - c));
+        if (c > 0 !== d > 0) hit(i + d / (d - c), j + 1);
+        if (d > 0 !== a > 0) hit(i, j + a / (a - d));
+      }
+      ctx.stroke();
+    }
+    function draw() {
+      var s = W / (gx - 1), i, j, k;
+      for (j = 0; j < gy; j++) for (i = 0; i < gx; i++) {
+        k = j * gx + i; var z = forward((i * s - cx) / unit, (j * s - cy) / unit), p = z / (5 + Math.abs(z)); F[k] = p;
+        var a = Math.abs(p), q = 4 * k;
+        img.data[q] = p > 0 ? 112 : 40; img.data[q + 1] = p > 0 ? 100 : 190; img.data[q + 2] = p > 0 ? 255 : 215; img.data[q + 3] = 8 + a * (p > 0 ? 135 : 92);
+      }
+      lctx.putImageData(img, 0, 0);
+      ctx.clearRect(0, 0, W, Ht); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(low, 0.5, 0.5, gx - 1, gy - 1, 0, 0, W, (gy - 1) * s);
+      ctx.lineWidth = 1;
+      [0.12, 0.24, 0.35, 0.45, 0.54, 0.61, 0.67, 0.72, 0.76, 0.8].forEach(function (l) {
+        ctx.strokeStyle = "rgba(185,170,255," + (0.62 - l * 0.45) + ")"; contour(l);
+        ctx.strokeStyle = "rgba(130,232,245," + (0.62 - l * 0.45) + ")"; contour(-l);
+      });
+      ctx.lineJoin = ctx.lineCap = "round";
+      ctx.strokeStyle = "rgba(150,160,255,0.22)"; ctx.lineWidth = 9; contour(0);
+      ctx.strokeStyle = "#F4F5FF"; ctx.lineWidth = 2; contour(0);
+      var ok = 0;
+      clean.forEach(function (p) {
+        if (forward(p.x, p.y) > 0 === p.c > 0) ok++;
+        ctx.beginPath(); ctx.arc(cx + p.x * unit, cy + p.y * unit, 3.2, 0, 6.2832); ctx.fillStyle = p.c ? "#C9BCFF" : "#7FEFFB"; ctx.fill();
+      });
+      ctx.strokeStyle = "#FF6585"; ctx.lineWidth = 2;
+      ctx.beginPath();
+      bad.forEach(function (p) { var x = cx + p.x * unit, y = cy + p.y * unit; ctx.moveTo(x - 4, y - 4); ctx.lineTo(x + 4, y + 4); ctx.moveTo(x + 4, y - 4); ctx.lineTo(x - 4, y + 4); });
+      ctx.stroke();
+      score.textContent = Math.round(100 * ok / clean.length) + "% of clean points right" + (bad.length ? ", " + bad.length + " bad added" : "");
+    }
+    function loop() {
+      raf = 0;
+      if (!visible || left <= 0) return;
+      for (var i = 0; i < 8 && left > 0; i++, left--) train();
+      draw(); raf = requestAnimationFrame(loop);
+    }
+    function go() {
+      if (reduce) { while (left-- > 0) train(); left = 0; draw(); }
+      else { draw(); if (!raf) raf = requestAnimationFrame(loop); }
+    }
+    function poison(x, y) {
+      for (var i = 0; i < 6; i++) { var px = x + gauss() * 0.05, py = y + gauss() * 0.05; bad.push({ x: px, y: py, c: forward(px, py) > 0 ? 0 : 1 }); }
+      if (bad.length > 90) bad.splice(0, bad.length - 90);
+      left = 1200; go();
+    }
+    stage.addEventListener("click", function (e) {
+      if (e.target.closest("button")) return;
+      var b = stage.getBoundingClientRect(); poison((e.clientX - b.left - cx) / unit, (e.clientY - b.top - cy) / unit);
+    });
+    document.getElementById("noise").addEventListener("click", function () { var p = clean[Math.floor(Math.random() * clean.length)]; poison(p.x, p.y); });
+    document.getElementById("again").addEventListener("click", function () { reset(); go(); });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { visible = es[es.length - 1].isIntersecting; if (visible && left > 0 && !raf && !reduce) raf = requestAnimationFrame(loop); }).observe(stage);
+    var rt;
+    window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { if (stage.clientWidth !== W || stage.clientHeight !== Ht) { size(); draw(); } }, 150); });
+    size(); reset(); go();
   })();
 
   /* cursor glow follow */
